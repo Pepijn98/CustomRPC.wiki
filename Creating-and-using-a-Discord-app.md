@@ -28,7 +28,7 @@ Now that we have that it's time to enable rich presence and add some assets.
 5. Select either small or large depending on which you want to add.
 6. Click the square if you selected large, click the circle if you selected small and choose your image to add
 7. Give it a name, pretty sure names can only be lower case and not contain any special characters except for `_`
-8. Make sure to click `Save changes`!
+8. Make sure to click `Save changes`!<br/>
 And done! You've successfully added your assets.
 
 ## Using your custom with CustomRPC
